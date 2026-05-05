@@ -19,6 +19,9 @@ const int Pin17 = 17;
 const int Pin18 = 18;
 const int Pin19 = 19;
 
+// Array updated with all pins and correct C++ syntax
+const int arr[] = {Pin0, Pin1, Pin2, Pin3, Pin4, Pin5, Pin6, Pin7, Pin8, Pin9, Pin10, Pin11, Pin12, Pin13, Pin14, Pin15, Pin16, Pin17, Pin18, Pin19};
+
 void setup() {
   pinMode(Pin0, OUTPUT);
   pinMode(Pin1, OUTPUT);
@@ -49,7 +52,7 @@ void loop() {
   digitalWrite(Pin0, HIGH);  
 
   digitalWrite(Pin1, LOW);    
-         
+          
   digitalWrite(Pin2, HIGH);   
   digitalWrite(Pin2, LOW);    
       

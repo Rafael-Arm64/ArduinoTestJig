@@ -13,7 +13,6 @@
   <a href="#how-it-fits-into-lab-debugging">Workflow</a> •
   <a href="#hardware--upload">Setup</a> •
   <a href="#current-sketch-behavior">Pin Behavior</a> •
-  <a href="#roadmap">Roadmap</a>
 </p>
 
 </div>
